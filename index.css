@@ -1,0 +1,462 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+:root{
+    --Red: hsl(0, 78%, 62%);
+    --Cyan: hsl(180, 62%, 55%);
+    --Orange: hsl(34, 97%, 64%);
+    --Blue: hsl(212, 86%, 64%);
+}
+
+main{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+.container{
+    text-align: center;
+    
+}
+
+.header{
+    padding-top: 5rem;
+    padding-bottom: 1rem;
+    font-weight: 200;
+    font-size: 2.5rem;
+    margin: 0;
+    color: hsl(234, 12%, 34%);
+    
+}
+
+.container p{
+    padding-top: 1rem;
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-align: center;
+    color: hsl(229, 6%, 66%);
+}
+
+.subheader{
+    font-weight: 600;
+    font-size: 2.5rem;
+    margin: 0;
+    color: hsl(234, 12%, 34%);
+}    
+
+section{
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+}
+
+section .container1 {
+    margin-top: 140px;
+    
+}
+
+section .container4{
+    margin-top: 140px;
+   
+}
+
+.container1, .container2, .container3, .container4{
+    padding-right: 20px;
+    width: 300px;
+    height: 230px;
+    border-radius: 1rem;
+    margin: .5rem;
+    box-shadow: 0 1rem 2rem .5rem #dedede;
+    
+    
+}
+
+.container1{
+     border-top: .5rem solid var(--Cyan);
+     
+
+}
+
+.container2{
+    border-top: .5rem solid var(--Red);
+}
+
+.container3{
+    border-top: .5rem solid var(--Orange);
+    padding-bottom: 1rem;
+}
+
+.container4{
+   border-top: .5rem solid var(--Blue);
+}
+
+section h3{
+    padding: 1rem;
+    color: hsl(234, 12%, 34%);
+}
+
+section p{
+    padding-left: 1rem;
+    color: hsl(229, 6%, 66%);
+}
+
+section img{
+    padding-top: 1.5rem;
+    padding-left: 12rem;
+}
+
+@media (max-width: 650px) {
+    .container p{
+        font-size: 1.4rem;
+    }
+    section{
+        display: grid;
+        grid-template-columns: repeat( 1fr);
+        column-gap: 2rem;
+        justify-content: center;
+        align-items: center;
+    }
+
+    section .container1{
+        margin-top: 0px;
+    }
+
+    section .container4{
+        margin-top: 0px;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
